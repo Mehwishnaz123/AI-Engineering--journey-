@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# Secrets — NEVER upload API keys
+.env
+*.env
+secrets.toml
+.streamlit/secrets.toml
+
+# Big files
+06-Resources/large-files/
+*.zip
+*.mp4
+*.mkv
+data/raw/
+*.pkl
+*.joblib
+
+# System
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
