@@ -13,6 +13,15 @@ Started: ____  Finished: ____
 - [ ] Data mapping and transformation
 - [ ] SSO, data residency, compliance
 
+## Practice target
+
+**Goal:** 1 integration project (receive a webhook, map data, call another API)
+
+**Where to practise:**
+- Use the course recordings and your own projects.
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

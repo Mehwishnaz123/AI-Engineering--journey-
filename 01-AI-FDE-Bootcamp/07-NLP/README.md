@@ -12,6 +12,15 @@ Started: ____  Finished: ____
 - [ ] Text classification and sentiment analysis
 - [ ] Metrics: F1, BLEU, ROUGE
 
+## Practice target
+
+**Goal:** 2 projects (sentiment analysis, text classifier)
+
+**Where to practise:**
+- [Hugging Face LLM/NLP course](https://huggingface.co/learn)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

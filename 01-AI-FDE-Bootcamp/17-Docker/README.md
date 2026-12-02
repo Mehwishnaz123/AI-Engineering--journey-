@@ -12,6 +12,16 @@ Started: ____  Finished: ____
 - [ ] Docker Compose
 - [ ] Containerizing FastAPI, Streamlit, ML and LLM apps
 
+## Practice target
+
+**Goal:** Containerize 3 of your apps (Streamlit, FastAPI, RAG app)
+
+**Where to practise:**
+- [Docker Get Started](https://docs.docker.com/get-started/)
+- [Play with Docker](https://labs.play-with-docker.com)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

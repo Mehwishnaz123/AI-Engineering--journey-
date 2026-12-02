@@ -11,6 +11,15 @@ Started: ____  Finished: ____
 - [ ] FAISS
 - [ ] Design considerations
 
+## Practice target
+
+**Goal:** 2 mini projects (semantic search over your own notes)
+
+**Where to practise:**
+- [Chroma docs](https://docs.trychroma.com)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

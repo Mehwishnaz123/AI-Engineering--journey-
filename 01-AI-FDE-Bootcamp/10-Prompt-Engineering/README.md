@@ -11,6 +11,16 @@ Started: ____  Finished: ____
 - [ ] Practical uses: summarization, QA, extraction, code
 - [ ] Prompt evaluation, LLM-as-a-judge
 
+## Practice target
+
+**Goal:** Build your own library of 30 tested prompts (save in practice/prompts.md)
+
+**Where to practise:**
+- [DeepLearning.AI short courses](https://www.deeplearning.ai/short-courses/)
+- [Anthropic prompt engineering guide](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

@@ -9,10 +9,12 @@ My complete learning record for becoming an AI Engineer / Forward Deployed Engin
 | `01-AI-FDE-Bootcamp/` | All 27 course modules, capstone projects, interview questions |
 | `02-Mathematics/` | Linear algebra, calculus, statistics, probability |
 | `03-DSA/` | Data structures and algorithms practice in Python |
-| `04-Extra-Learning/` | Learning outside the course |
+| `04-Extra-Learning/` | Linux, HTML/CSS/JS and other learning outside the course |
 | `05-Interview-Prep/` | HR, technical and system design prep |
 | `06-Resources/` | Books, PDFs, cheat sheets |
 | `07-Resume-and-Portfolio/` | Resume, portfolio, LinkedIn drafts |
+| `JOB-READY-CHECKLIST.md` | Everything to tick before applying for jobs |
+| `STUDY-REMINDERS.md` | Daily, weekly and monthly routine |
 
 Every module folder has the same shape: `notes/` (my notes + `handwritten/` scans), `code/` (session code), `practice/` (my own code), `projects/`.
 
@@ -54,7 +56,9 @@ Every module folder has the same shape: `notes/` (my notes + `handwritten/` scan
 - [ ] Mathematics: calculus for ML
 - [ ] Statistics
 - [ ] Probability
-- [ ] DSA: 100 problems
+- [ ] DSA: 150 problems (NeetCode 150)
+- [ ] Linux basics
+- [ ] HTML/CSS/JS basics (optional)
 
 ## Connect
 - GitHub: [Mehwishnaz123](https://github.com/Mehwishnaz123)

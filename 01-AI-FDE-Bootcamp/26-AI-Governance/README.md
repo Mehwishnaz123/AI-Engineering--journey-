@@ -10,6 +10,15 @@ Started: ____  Finished: ____
 - [ ] AI risk management
 - [ ] Governance in practice: audit logs, model cards
 
+## Practice target
+
+**Goal:** 1 risk register + model card for one of your projects
+
+**Where to practise:**
+- [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

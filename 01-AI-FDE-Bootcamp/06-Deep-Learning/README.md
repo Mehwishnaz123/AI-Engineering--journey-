@@ -14,6 +14,16 @@ Started: ____  Finished: ____
 - [ ] RNN and LSTM
 - [ ] Saving, loading and inference
 
+## Practice target
+
+**Goal:** 2 projects (one ANN on tabular data, one CNN on images)
+
+**Where to practise:**
+- [Kaggle Learn: Intro to Deep Learning](https://www.kaggle.com/learn/intro-to-deep-learning)
+- [PyTorch tutorials](https://pytorch.org/tutorials/)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

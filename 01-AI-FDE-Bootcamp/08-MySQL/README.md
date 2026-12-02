@@ -14,6 +14,17 @@ Started: ____  Finished: ____
 - [ ] EXPLAIN and query optimization
 - [ ] Connecting MySQL to Python
 
+## Practice target
+
+**Goal:** LeetCode SQL 50 + 30 HackerRank SQL problems
+
+**Where to practise:**
+- [LeetCode Top SQL 50](https://leetcode.com/studyplan/top-sql-50/)
+- [HackerRank SQL](https://www.hackerrank.com/domains/sql)
+- [SQLBolt (interactive lessons)](https://sqlbolt.com)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

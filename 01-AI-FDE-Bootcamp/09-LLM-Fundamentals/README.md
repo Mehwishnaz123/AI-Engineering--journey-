@@ -12,6 +12,15 @@ Started: ____  Finished: ____
 - [ ] Limitations: hallucinations, cutoff, bias
 - [ ] Calling an LLM API from Python, token and cost calculator
 
+## Practice target
+
+**Goal:** 20 small experiments calling LLM APIs (temperature, tokens, cost)
+
+**Where to practise:**
+- [DeepLearning.AI short courses](https://www.deeplearning.ai/short-courses/)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

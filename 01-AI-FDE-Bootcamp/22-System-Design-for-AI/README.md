@@ -12,6 +12,15 @@ Started: ____  Finished: ____
 - [ ] Security and cost optimization
 - [ ] Case studies
 
+## Practice target
+
+**Goal:** Write up 8 designs (diagram + 1 page each): RAG app, chatbot, document AI, etc.
+
+**Where to practise:**
+- [System Design Primer](https://github.com/donnemartin/system-design-primer)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

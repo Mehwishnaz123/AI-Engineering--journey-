@@ -12,6 +12,15 @@ Started: ____  Finished: ____
 - [ ] AI opportunity assessment
 - [ ] Writing BRD and TRD documents
 
+## Practice target
+
+**Goal:** 2 practice BRDs + process maps (e.g. a dental clinic, a shop)
+
+**Where to practise:**
+- [draw.io (free diagrams)](https://app.diagrams.net)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

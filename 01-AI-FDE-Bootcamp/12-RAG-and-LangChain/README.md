@@ -14,6 +14,16 @@ Started: ____  Finished: ____
 - [ ] LlamaIndex overview
 - [ ] RAG evaluation
 
+## Practice target
+
+**Goal:** 3 RAG apps (PDF chatbot, notes Q&A, website Q&A) with evaluation
+
+**Where to practise:**
+- [LangChain docs](https://python.langchain.com)
+- [LangChain Academy (free)](https://academy.langchain.com)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

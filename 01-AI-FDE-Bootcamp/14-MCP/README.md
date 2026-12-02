@@ -13,6 +13,15 @@ Started: ____  Finished: ____
 - [ ] MCP security
 - [ ] Deploying MCP servers with Docker
 
+## Practice target
+
+**Goal:** 2 MCP servers (one for files, one for a database)
+
+**Where to practise:**
+- [Model Context Protocol docs](https://modelcontextprotocol.io)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

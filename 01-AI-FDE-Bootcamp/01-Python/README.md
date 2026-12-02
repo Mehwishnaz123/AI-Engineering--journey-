@@ -13,6 +13,17 @@ Started: ____  Finished: ____
 - [ ] Virtual environments, pip, requirements.txt
 - [ ] Production Python: type hints, Pydantic, asyncio, pytest, logging, env variables and secrets
 
+## Practice target
+
+**Goal:** 100 exercises + 3 mini programs (calculator, to-do list, file organizer)
+
+**Where to practise:**
+- [HackerRank Python](https://www.hackerrank.com/domains/python)
+- [Exercism Python track](https://exercism.org/tracks/python)
+- [W3Resource Python exercises](https://www.w3resource.com/python-exercises/)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

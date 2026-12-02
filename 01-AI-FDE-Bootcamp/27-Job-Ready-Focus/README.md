@@ -9,6 +9,15 @@ Started: ____  Finished: ____
 - [ ] LinkedIn optimization
 - [ ] Job search workflow
 
+## Practice target
+
+**Goal:** Resume reviewed, LinkedIn optimized, portfolio site live
+
+**Where to practise:**
+- Use the course recordings and your own projects.
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

@@ -12,6 +12,16 @@ Started: ____  Finished: ____
 - [ ] LangGraph
 - [ ] Microsoft Agent Framework
 
+## Practice target
+
+**Goal:** 3 agents (research agent, SQL agent, multi-agent workflow)
+
+**Where to practise:**
+- [LangChain Academy: LangGraph](https://academy.langchain.com)
+- [CrewAI docs](https://docs.crewai.com)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

@@ -10,6 +10,15 @@ Started: ____  Finished: ____
 - [ ] Time travel, streams, tasks
 - [ ] RBAC and connecting to Python
 
+## Practice target
+
+**Goal:** 1 warehouse project (load raw data, build star schema, query)
+
+**Where to practise:**
+- [Snowflake quickstarts](https://quickstarts.snowflake.com)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

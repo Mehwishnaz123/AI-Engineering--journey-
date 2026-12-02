@@ -13,6 +13,15 @@ Started: ____  Finished: ____
 - [ ] Post-deployment support
 - [ ] Professional skills
 
+## Practice target
+
+**Goal:** 3 recorded mock client demos (5 min each) of your projects
+
+**Where to practise:**
+- Use the course recordings and your own projects.
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

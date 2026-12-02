@@ -14,6 +14,16 @@ Started: ____  Finished: ____
 - [ ] CloudWatch and Secrets Manager
 - [ ] Deploying FastAPI/Streamlit on EC2
 
+## Practice target
+
+**Goal:** Deploy 2 apps on AWS (use the Free Tier, set a billing alarm first)
+
+**Where to practise:**
+- [AWS Skill Builder (free courses)](https://skillbuilder.aws)
+- [AWS Free Tier](https://aws.amazon.com/free/)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

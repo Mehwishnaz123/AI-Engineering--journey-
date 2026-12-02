@@ -13,6 +13,15 @@ Started: ____  Finished: ____
 - [ ] Security: OAuth 2.0, JWT, API keys
 - [ ] Reliability: validation, retries, rate limiting
 
+## Practice target
+
+**Goal:** 3 APIs (CRUD app, ML model API, auth with JWT)
+
+**Where to practise:**
+- [FastAPI official tutorial](https://fastapi.tiangolo.com/tutorial/)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

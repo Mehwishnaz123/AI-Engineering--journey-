@@ -12,6 +12,16 @@ Started: ____  Finished: ____
 - [ ] Deployment: Ollama, containers
 - [ ] Fine-tuning: PEFT, LoRA, QLoRA
 
+## Practice target
+
+**Goal:** 1 app with tracing, evaluation set (20+ questions) and guardrails
+
+**Where to practise:**
+- [Langfuse docs](https://langfuse.com/docs)
+- [RAGAS docs](https://docs.ragas.io)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

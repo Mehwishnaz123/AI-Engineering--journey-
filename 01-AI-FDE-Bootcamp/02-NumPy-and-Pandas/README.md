@@ -14,6 +14,17 @@ Started: ____  Finished: ____
 - [ ] apply, map, get_dummies, groupby, merge/join/concat
 - [ ] Date-time and string operations
 
+## Practice target
+
+**Goal:** NumPy 100 exercises + 50 Pandas exercises + 2 dataset cleanups
+
+**Where to practise:**
+- [100 NumPy exercises](https://github.com/rougier/numpy-100)
+- [Kaggle Learn: Pandas](https://www.kaggle.com/learn/pandas)
+- [Kaggle datasets](https://www.kaggle.com/datasets)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

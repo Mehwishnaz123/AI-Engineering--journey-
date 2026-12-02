@@ -12,6 +12,16 @@ Started: ____  Finished: ____
 - [ ] Connecting Streamlit to FastAPI
 - [ ] Deploying on Streamlit Community Cloud
 
+## Practice target
+
+**Goal:** 3 apps, 1 deployed online
+
+**Where to practise:**
+- [Streamlit docs](https://docs.streamlit.io)
+- [30 Days of Streamlit](https://30days.streamlit.app)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

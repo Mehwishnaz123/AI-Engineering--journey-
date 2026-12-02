@@ -11,6 +11,15 @@ Started: ____  Finished: ____
 - [ ] Variables and passing data
 - [ ] End-to-end ETL pipeline
 
+## Practice target
+
+**Goal:** 1 scheduled ETL pipeline (DAG with 3+ tasks)
+
+**Where to practise:**
+- [Airflow tutorial](https://airflow.apache.org/docs/apache-airflow/stable/tutorial/index.html)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |

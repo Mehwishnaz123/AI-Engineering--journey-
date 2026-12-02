@@ -12,6 +12,15 @@ Started: ____  Finished: ____
 - [ ] README, .gitignore
 - [ ] GitHub Actions and CI/CD
 
+## Practice target
+
+**Goal:** Finish all levels of Learn Git Branching + commit to this repo every study day
+
+**Where to practise:**
+- [Learn Git Branching](https://learngitbranching.js.org)
+
+**Rule:** a topic is done only when you can write the code without looking.
+
 ## How to use this folder
 
 | Folder | What goes here |
